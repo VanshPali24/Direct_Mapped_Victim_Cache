@@ -1,0 +1,8 @@
+* text=auto
+
+*.v    text
+*.sv   text
+*.vh   text
+*.xdc  text
+*.tcl  text
+

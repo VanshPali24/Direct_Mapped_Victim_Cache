@@ -1,0 +1,79 @@
+# --------------------------------------------------
+# Vivado Generated Files
+# --------------------------------------------------
+
+# Vivado cache
+*.cache/
+.cache/
+
+# Hardware build outputs
+*.hw/
+.hw/
+
+# IP generated files
+*.ip_user_files/
+.ip_user_files/
+
+# Simulation outputs
+*.sim/
+.sim/
+
+# Runs directory
+*.runs/
+.runs/
+
+# Temporary files
+*.tmp
+*.jou
+*.log
+*.str
+
+# Backup files
+*~
+*.bak
+
+# Xilinx database files
+*.Xil/
+.Xil/
+
+# Webtalk
+webtalk*
+*.pb
+
+# HLS files
+*.autopilot/
+solution/
+
+# Generated bitstreams/reports
+*.bit
+*.bin
+*.ltx
+*.rpt
+*.dcp
+
+# SDK/Vitis
+.sdk/
+.vitis/
+.export/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# --------------------------------------------------
+# KEEP SOURCE FILES
+# --------------------------------------------------
+
+# Keep project source directory
+!*.srcs/
+
+# Keep RTL/testbench/constraints
+!*.v
+!*.sv
+!*.vh
+!*.xdc
+!*.mem
+!*.coe
+
+# Keep project file (optional)
+!*.xpr
